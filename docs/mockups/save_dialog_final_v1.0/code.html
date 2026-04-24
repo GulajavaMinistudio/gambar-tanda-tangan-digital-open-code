@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-tint": "#006d44",
+              "on-tertiary-fixed": "#380c00",
+              "secondary-container": "#fe7e4f",
+              "primary-fixed-dim": "#80d8a6",
+              "on-surface": "#191c1d",
+              "on-surface-variant": "#3f4942",
+              "error": "#ba1a1a",
+              "on-primary": "#ffffff",
+              "primary": "#005232",
+              "on-primary-container": "#93ecb8",
+              "background": "#f8f9fa",
+              "tertiary": "#832800",
+              "on-secondary": "#ffffff",
+              "secondary-fixed-dim": "#ffb59c",
+              "surface-dim": "#d9dadb",
+              "primary-container": "#006d44",
+              "surface-container-low": "#f3f4f5",
+              "inverse-on-surface": "#f0f1f2",
+              "on-primary-fixed": "#002111",
+              "surface-container-lowest": "#ffffff",
+              "inverse-surface": "#2e3132",
+              "secondary": "#a43c12",
+              "on-secondary-fixed": "#380c00",
+              "secondary-fixed": "#ffdbcf",
+              "outline-variant": "#bec9bf",
+              "on-tertiary": "#ffffff",
+              "surface-container-high": "#e7e8e9",
+              "tertiary-container": "#a53d12",
+              "on-secondary-container": "#6b1f00",
+              "surface": "#f8f9fa",
+              "on-error-container": "#93000a",
+              "error-container": "#ffdad6",
+              "outline": "#6f7a71",
+              "inverse-primary": "#80d8a6",
+              "surface-variant": "#e1e3e4",
+              "surface-container": "#edeeef",
+              "surface-bright": "#f8f9fa",
+              "on-tertiary-fixed-variant": "#822800",
+              "surface-container-highest": "#e1e3e4",
+              "tertiary-fixed-dim": "#ffb59c",
+              "on-background": "#191c1d",
+              "primary-fixed": "#9cf5c1",
+              "tertiary-fixed": "#ffdbcf"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .glass-effect {
+            background: rgba(248, 249, 250, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+        body {
+          min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body min-h-screen overflow-hidden">
+<!-- Top App Bar (Shared Component) -->
+<header class="bg-[#f8f9fa] dark:bg-[#191c1d] sticky top-0 z-40">
+<div class="flex items-center w-full px-6 py-4 max-w-screen-2xl mx-auto"><div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-[#006D44] hover:bg-surface-container-high p-2 transition-colors active:scale-95 duration-150 rounded-xl">arrow_back</button>
+<h1 class="font-headline font-extrabold text-[#006D44] text-xl tracking-tight">Tanda Tangan</h1>
+</div></div>
+</header>
+<!-- Background Workspace Canvas (Visual Context) -->
+<main class="relative w-full h-[calc(100vh-72px)] p-6 bg-surface-container-low flex items-center justify-center">
+<!-- Editorial Empty State / Workspace Canvas -->
+<div class="w-full max-w-4xl aspect-[1.4/1] bg-surface-container-lowest rounded-[2rem] shadow-sm flex flex-col items-center justify-center p-12 relative overflow-hidden"><div class="absolute inset-0 opacity-[0.03]" style="background-image: radial-gradient(#006D44 1px, transparent 1px); background-size: 24px 24px;"></div>
+<div class="relative z-10 w-full flex flex-col items-center">
+<span class="material-symbols-outlined text-primary/10 text-9xl mb-6" style="font-variation-settings: 'wght' 100;">signature</span>
+<h2 class="font-headline text-2xl text-on-surface-variant/30 font-bold uppercase tracking-[0.2em]">Digital Atelier</h2>
+</div></div>
+<!-- Overlay / Scrim -->
+<div class="absolute inset-0 bg-on-surface/20 backdrop-blur-sm z-50 flex items-end justify-center">
+<!-- Bottom Sheet Container -->
+<div class="w-full max-w-xl bg-surface-container-lowest rounded-t-[2.5rem] shadow-[0_-8px_32px_rgba(0,0,0,0.08)] p-8 pb-12 transition-transform duration-500 ease-out translate-y-0">
+<!-- Handle -->
+<div class="w-12 h-1.5 bg-surface-container-highest rounded-full mx-auto mb-8"></div>
+<!-- Header Section -->
+<div class="mb-10 text-center md:text-left">
+<h2 class="font-headline text-3xl font-extrabold text-on-surface tracking-tight mb-2">Simpan Tanda Tangan</h2>
+<p class="font-body text-on-surface-variant">Simpan hasil ke perangkat Android Anda</p>
+</div>
+<!-- Form Content -->
+<div class="space-y-8">
+<!-- Filename Input -->
+<div class="space-y-3">
+<label class="block font-headline text-sm font-bold text-on-surface-variant uppercase tracking-widest px-1">Nama file</label>
+<div class="group relative">
+<input class="w-full bg-surface-container-low border-none rounded-2xl py-5 px-6 font-body text-on-surface placeholder:text-on-surface-variant/40 focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Tanda Tangan Saya" type="text"/>
+<div class="absolute right-6 top-1/2 -translate-y-1/2 opacity-0 group-focus-within:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary" data-icon="edit">edit</span>
+</div>
+</div>
+</div>
+<!-- Format Selection -->
+<div class="space-y-4">
+<label class="block font-headline text-sm font-bold text-on-surface-variant uppercase tracking-widest px-1">Pilih Format</label>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<!-- JPG Option -->
+<label class="relative flex items-center gap-4 p-5 rounded-2xl bg-surface-container-low cursor-pointer border-2 border-transparent transition-all hover:bg-surface-container-high has-[:checked]:bg-primary-container/10 has-[:checked]:border-primary-container">
+<input checked="" class="hidden peer" name="format" type="radio" value="jpg"/>
+<div class="w-6 h-6 rounded-full border-2 border-outline-variant flex items-center justify-center peer-checked:border-primary-container peer-checked:bg-primary-container">
+<div class="w-2 h-2 rounded-full bg-white opacity-0 peer-checked:opacity-100"></div>
+</div>
+<div class="flex flex-col">
+<span class="font-bold text-on-surface">JPG</span>
+<span class="text-xs text-on-surface-variant">latar putih</span>
+</div>
+</label>
+<!-- PNG Option -->
+<label class="relative flex items-center gap-4 p-5 rounded-2xl bg-surface-container-low cursor-pointer border-2 border-transparent transition-all hover:bg-surface-container-high has-[:checked]:bg-primary-container/10 has-[:checked]:border-primary-container">
+<input class="hidden peer" name="format" type="radio" value="png"/>
+<div class="w-6 h-6 rounded-full border-2 border-outline-variant flex items-center justify-center peer-checked:border-primary-container peer-checked:bg-primary-container">
+<div class="w-2 h-2 rounded-full bg-white opacity-0 peer-checked:opacity-100"></div>
+</div>
+<div class="flex flex-col">
+<span class="font-bold text-on-surface">PNG</span>
+<span class="text-xs text-on-surface-variant">latar transparan</span>
+</div>
+</label>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="mt-12 flex flex-col gap-4">
+<button class="w-full py-5 px-8 font-headline font-bold text-on-surface-variant hover:bg-surface-container-high transition-colors text-lg active:scale-95 rounded-xl">
+                        Batal
+                    </button>
+<button class="w-full py-5 px-8 font-headline font-bold text-on-primary bg-gradient-to-br from-primary to-primary-container shadow-lg shadow-primary/20 transition-all hover:shadow-xl hover:shadow-primary/30 text-lg active:scale-95 rounded-xl">
+                        Simpan
+                    </button>
+</div>
+</div>
+</div>
+</main>
+</body></html>

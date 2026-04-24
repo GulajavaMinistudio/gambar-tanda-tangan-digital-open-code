@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Digital Atelier - Signature Workspace</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-tint": "#006d44",
+              "on-tertiary-fixed": "#380c00",
+              "secondary-container": "#fe7e4f",
+              "primary-fixed-dim": "#80d8a6",
+              "on-surface": "#191c1d",
+              "on-primary-fixed-variant": "#005232",
+              "on-surface-variant": "#3f4942",
+              "error": "#ba1a1a",
+              "on-primary": "#ffffff",
+              "primary": "#005232",
+              "on-primary-container": "#93ecb8",
+              "background": "#f8f9fa",
+              "on-error": "#ffffff",
+              "tertiary": "#832800",
+              "on-secondary": "#ffffff",
+              "secondary-fixed-dim": "#ffb59c",
+              "on-secondary-fixed-variant": "#822800",
+              "surface-dim": "#d9dadb",
+              "primary-container": "#006d44",
+              "surface-container-low": "#f3f4f5",
+              "inverse-on-surface": "#f0f1f2",
+              "on-primary-fixed": "#002111",
+              "surface-container-lowest": "#ffffff",
+              "inverse-surface": "#2e3132",
+              "secondary": "#a43c12",
+              "on-secondary-fixed": "#380c00",
+              "secondary-fixed": "#ffdbcf",
+              "outline-variant": "#bec9bf",
+              "on-tertiary": "#ffffff",
+              "surface-container-high": "#e7e8e9",
+              "tertiary-container": "#a53d12",
+              "on-secondary-container": "#6b1f00",
+              "surface": "#f8f9fa",
+              "on-error-container": "#93000a",
+              "error-container": "#ffdad6",
+              "outline": "#6f7a71",
+              "inverse-primary": "#80d8a6",
+              "surface-variant": "#e1e3e4",
+              "surface-container": "#edeeef",
+              "surface-bright": "#f8f9fa",
+              "on-tertiary-fixed-variant": "#822800",
+              "surface-container-highest": "#e1e3e4",
+              "tertiary-fixed-dim": "#ffb59c",
+              "on-background": "#191c1d",
+              "primary-fixed": "#9cf5c1",
+              "tertiary-fixed": "#ffdbcf"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+      }
+      .signature-grid {
+        background-image: radial-gradient(circle, #bec9bf 1px, transparent 1px);
+        background-size: 24px 24px;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-[#f8f9fa] dark:bg-[#191c1d] sticky top-0 z-50">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="hover:bg-[#f3f4f5] p-2 rounded-full transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined text-[#005232]" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-headline font-bold text-lg tracking-tight text-[#005232]">Tanda Tangan</h1>
+</div>
+</div>
+</header>
+<main class="flex-grow flex flex-col px-6 py-8 max-w-screen-xl mx-auto w-full">
+<!-- Editorial Header Section -->
+<div class="mb-8">
+<h2 class="font-headline font-extrabold text-5xl md:text-6xl text-on-surface tracking-tight leading-none mb-4">Ruang Kerja</h2>
+<p class="text-on-surface-variant max-w-md text-lg leading-relaxed">
+                Buat identitas digital Anda dengan presisi editorial di studio tanda tangan kami.
+            </p>
+</div>
+<!-- Action Row - DEV-MED-03: Aligned into one horizontal row -->
+<div class="flex items-center gap-3 mb-10 overflow-x-auto pb-2 scrollbar-hide">
+<button class="flex-shrink-0 bg-primary bg-gradient-to-br from-primary to-primary-container text-on-primary px-6 py-3 rounded-full font-semibold shadow-xl shadow-primary/10 flex items-center gap-2 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-lg" data-icon="palette">palette</span>
+<span class="whitespace-nowrap">Ganti Warna</span>
+</button>
+<button class="flex-shrink-0 opacity-30 bg-surface-container text-on-surface-variant px-6 py-3 rounded-full font-semibold flex items-center gap-2 cursor-not-allowed" disabled="">
+<span class="material-symbols-outlined text-lg" data-icon="save">save</span>
+<span class="whitespace-nowrap">Simpan</span>
+</button>
+<button class="flex-shrink-0 opacity-30 bg-surface-container text-on-surface-variant px-6 py-3 rounded-full font-semibold flex items-center gap-2 cursor-not-allowed" disabled="">
+<span class="material-symbols-outlined text-lg" data-icon="delete">delete</span>
+<span class="whitespace-nowrap">Hapus</span>
+</button>
+</div>
+<!-- Canvas Card: The Digital Atelier Signature Area -->
+<div class="relative flex-grow min-h-[400px] group mb-8">
+<!-- Tonal Layering: Level 1 Container -->
+<div class="absolute inset-0 bg-surface-container-low rounded-[2.5rem] transition-all duration-500"></div>
+<!-- Canvas Board: Level 2 White Card -->
+<div class="absolute inset-4 md:inset-8 bg-surface-container-lowest rounded-[1.5rem] signature-grid flex flex-col items-center justify-center border border-outline-variant/10 shadow-sm overflow-hidden">
+<!-- Glassmorphic Overlay for Empty State -->
+<div class="z-10 text-center px-6">
+<div class="mb-6 inline-flex items-center justify-center w-20 h-20 rounded-3xl bg-surface-container-low text-primary-container/40">
+<span class="material-symbols-outlined text-4xl" data-icon="edit_square">edit_square</span>
+</div>
+<h3 class="font-headline font-bold text-2xl text-on-surface mb-2">
+                        Tulis tanda tangan Anda pada area di bawah
+                    </h3>
+<p class="text-on-surface-variant font-medium opacity-60">
+                        Belum ada tanda tangan pada kanvas
+                    </p>
+</div>
+<!-- Subtle Interaction Hint (Bottom Edge) -->
+<div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex items-center gap-2 text-outline text-xs font-semibold tracking-widest uppercase opacity-40">
+<span class="material-symbols-outlined text-sm" data-icon="gesture">gesture</span>
+                    Sentuh atau Mouse untuk Menggambar
+                </div>
+</div>
+<!-- DEV-MED-04: Removed orange FAB from this position -->
+</div>
+</main>
+<!-- Footer Spacer -->
+<div class="h-8"></div>
+</body></html>

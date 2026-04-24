@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-tint": "#006d44",
+              "on-tertiary-fixed": "#380c00",
+              "secondary-container": "#fe7e4f",
+              "primary-fixed-dim": "#80d8a6",
+              "on-surface": "#191c1d",
+              "on-surface-variant": "#3f4942",
+              "error": "#ba1a1a",
+              "on-primary": "#ffffff",
+              "primary": "#005232",
+              "on-primary-container": "#93ecb8",
+              "background": "#f8f9fa",
+              "on-error": "#ffffff",
+              "tertiary": "#832800",
+              "on-secondary": "#ffffff",
+              "secondary-fixed-dim": "#ffb59c",
+              "on-secondary-fixed-variant": "#822800",
+              "surface-dim": "#d9dadb",
+              "primary-container": "#006d44",
+              "on-primary-container": "#93ecb8",
+              "surface-container-low": "#f3f4f5",
+              "inverse-on-surface": "#f0f1f2",
+              "on-primary-fixed": "#002111",
+              "surface-container-lowest": "#ffffff",
+              "inverse-surface": "#2e3132",
+              "secondary": "#a43c12",
+              "on-secondary-fixed": "#380c00",
+              "secondary-fixed": "#ffdbcf",
+              "outline-variant": "#bec9bf",
+              "on-tertiary": "#ffffff",
+              "surface-container-high": "#e7e8e9",
+              "tertiary-container": "#a53d12",
+              "on-secondary-container": "#6b1f00",
+              "surface": "#f8f9fa",
+              "on-error-container": "#93000a",
+              "error-container": "#ffdad6",
+              "outline": "#6f7a71",
+              "inverse-primary": "#80d8a6",
+              "surface-variant": "#e1e3e4",
+              "surface-container": "#edeeef",
+              "surface-bright": "#f8f9fa",
+              "on-tertiary-fixed-variant": "#822800",
+              "surface-container-highest": "#e1e3e4",
+              "tertiary-fixed-dim": "#ffb59c",
+              "on-background": "#191c1d",
+              "primary-fixed": "#9cf5c1",
+              "tertiary-fixed": "#ffdbcf"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .signature-gradient {
+            background: linear-gradient(135deg, #005232 0%, #006d44 100%);
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar (Simplified) -->
+<header class="bg-[#f8f9fa] dark:bg-[#191c1d] sticky top-0 z-50">
+<div class="flex justify-center items-center w-full px-6 py-4 max-w-screen-2xl mx-auto">
+<h1 class="font-manrope font-black text-[#005232] dark:text-[#006D44] text-lg tracking-tight">Digital Atelier</h1>
+</div>
+</header>
+<main class="max-w-screen-2xl mx-auto px-6 pt-8 pb-12">
+<!-- Hero Section -->
+<section class="relative overflow-hidden rounded-[2.5rem] bg-surface-container-low mb-12 flex flex-col md:flex-row items-center">
+<div class="flex-1 p-8 md:p-16 lg:p-24 z-10">
+<span class="inline-block px-4 py-1.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label text-xs font-semibold tracking-wider uppercase mb-6">Editorial Utility v1.0</span>
+<h2 class="font-headline font-extrabold text-5xl md:text-7xl text-on-surface tracking-tight mb-6 leading-[1.1]">
+                Tanda Tangan <br/><span class="text-primary">Digital</span>
+</h2>
+<p class="text-on-surface-variant text-xl md:text-2xl max-w-xl mb-10 leading-relaxed font-body">
+                Buat tanda tangan dengan cepat dan ringan dalam lingkungan kerja yang cerah dan elegan.
+            </p>
+<div class="flex flex-wrap gap-4">
+<button class="signature-gradient text-on-primary px-8 py-4 rounded-full font-bold flex items-center gap-2 shadow-[0_8px_32px_rgba(0,82,50,0.15)] active:scale-95 transition-all">
+<span>Mulai Sekarang</span>
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="flex-1 relative w-full h-[400px] md:h-[600px]">
+<img class="w-full h-full object-cover grayscale opacity-90" data-alt="minimalist overhead shot of a clean wooden desk with a high-end digital tablet, stylus pen, and soft morning sunlight shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbSWZaNgwE9M5bzRp-HKOt26mUKi9jXtU5ft9EiP-zy-4r3-j_zTh3siSPNs2UruBpD-rxZvcIVJoUHhMu-75h70MEgja24VKZ__ZrD-B-mhbq9QhKBu6u7BPzZjhKVol7Cs2CPl78OTaqklPpvnloXSU5ihxmg8lf275ixoQ_aKsfbbLAHiJYldWbZmdcJ4oC3fVQPE4J2CNYmJoWwD0Hfqgqq44OL7OS3bTPY2pYtiAtTqVR_zBkvnXvXzgMnNeHm0xmPQwhEGE"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-low via-transparent to-transparent"></div>
+</div>
+</section>
+<!-- Bento Grid Actions -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 max-w-3xl mx-auto">
+<!-- Primary Action Card -->
+<div class="md:col-span-8 bg-surface-container-lowest rounded-[2rem] p-8 md:p-12 shadow-[0_4px_32px_rgba(0,0,0,0.02)] border border-outline-variant/10 flex flex-col justify-between group">
+<div>
+<div class="flex justify-between items-start mb-12">
+<div class="w-16 h-16 rounded-2xl signature-gradient flex items-center justify-center text-white shadow-lg">
+<span class="material-symbols-outlined text-4xl" data-icon="draw">draw</span>
+</div>
+<span class="text-5xl font-headline font-black text-surface-container-highest tracking-tighter">01</span>
+</div>
+<h3 class="font-headline font-bold text-3xl text-on-surface mb-4">Buat Tanda Tangan</h3>
+<p class="text-on-surface-variant text-lg max-w-md mb-8">Kanvas tanda tangan premium dengan sensitivitas tekanan tinggi untuk hasil yang autentik.</p>
+</div>
+<button class="w-full bg-primary py-5 rounded-2xl text-on-primary font-bold text-lg flex items-center justify-center gap-3 transition-all group-hover:gap-5">
+<span>Mulai</span>
+<span class="material-symbols-outlined" data-icon="edit_square">edit_square</span>
+</button>
+</div>
+<!-- Secondary Stack -->
+<div class="md:col-span-4 flex flex-col gap-8">
+<!-- Help Card (Support Card) -->
+<div class="flex-1 bg-surface-container rounded-[2rem] p-8 hover:bg-surface-container-high transition-colors cursor-pointer group">
+<div class="flex items-center justify-between mb-6">
+<div class="w-12 h-12 rounded-xl bg-white flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined" data-icon="help_center">help_center</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</div>
+<h4 class="font-headline font-bold text-xl text-on-surface mb-2">Bantuan</h4>
+<p class="text-on-surface-variant font-body text-sm leading-relaxed">Panduan lengkap penggunaan aplikasi dan FAQ.</p>
+</div>
+<!-- About Card (Support Card) -->
+<div class="flex-1 bg-secondary-fixed rounded-[2rem] p-8 hover:bg-secondary-container transition-colors cursor-pointer group">
+<div class="flex items-center justify-between mb-6">
+<div class="w-12 h-12 rounded-xl bg-on-secondary flex items-center justify-center text-secondary shadow-sm">
+<span class="material-symbols-outlined" data-icon="info">info</span>
+</div>
+<span class="material-symbols-outlined text-on-secondary-fixed-variant group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</div>
+<h4 class="font-headline font-bold text-xl text-on-secondary-fixed mb-2">Tentang Aplikasi</h4>
+<p class="text-on-secondary-fixed-variant font-body text-sm leading-relaxed">Mengenal Digital Atelier dan visi kami untuk dokumen masa depan.</p>
+</div>
+</div>
+</div>
+</main>
+</body></html>

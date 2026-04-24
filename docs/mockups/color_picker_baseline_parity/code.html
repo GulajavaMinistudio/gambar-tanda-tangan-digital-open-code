@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#191c1d",
+                        "on-secondary-container": "#6b1f00",
+                        "on-background": "#191c1d",
+                        "secondary-container": "#fe7e4f",
+                        "on-tertiary-fixed": "#380c00",
+                        "surface-variant": "#e1e3e4",
+                        "surface-container-high": "#e7e8e9",
+                        "surface-container": "#edeeef",
+                        "primary": "#005232",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "primary-container": "#006d44",
+                        "surface-dim": "#d9dadb",
+                        "on-tertiary-fixed-variant": "#822800",
+                        "error": "#ba1a1a",
+                        "background": "#f8f9fa",
+                        "tertiary-fixed-dim": "#ffb59c",
+                        "secondary-fixed": "#ffdbcf",
+                        "tertiary-container": "#a53d12",
+                        "primary-fixed-dim": "#80d8a6",
+                        "on-surface-variant": "#3f4942",
+                        "on-secondary-fixed": "#380c00",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed-variant": "#005232",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#ffdbcf",
+                        "surface-container-low": "#f3f4f5",
+                        "secondary": "#a43c12",
+                        "on-secondary-fixed-variant": "#822800",
+                        "on-primary": "#ffffff",
+                        "surface": "#f8f9fa",
+                        "inverse-surface": "#2e3132",
+                        "on-primary-fixed": "#002111",
+                        "error-container": "#ffdad6",
+                        "outline": "#6f7a71",
+                        "inverse-primary": "#80d8a6",
+                        "on-tertiary-container": "#ffcfbf",
+                        "tertiary": "#832800",
+                        "secondary-fixed-dim": "#ffb59c",
+                        "outline-variant": "#bec9bf",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface-bright": "#f8f9fa",
+                        "on-primary-container": "#93ecb8",
+                        "surface-tint": "#006d44",
+                        "primary-fixed": "#9cf5c1"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        .bottom-sheet-backdrop {
+            background-color: rgba(25, 28, 29, 0.4);
+            backdrop-filter: blur(8px);
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen flex flex-col">
+<!-- Main Content Canvas (Background Mockup) -->
+<main class="flex-grow relative overflow-hidden flex flex-col items-center justify-center p-6">
+<!-- Mock Signature Canvas for Context -->
+<div class="w-full max-w-2xl aspect-[4/3] bg-surface-container-lowest rounded-xl shadow-[0_8px_32px_rgba(0,0,0,0.04)] flex flex-col p-8 border border-outline-variant/15">
+<div class="flex justify-between items-center mb-12">
+<div class="h-8 w-32 bg-surface-container-low rounded-lg"></div>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-high"></div>
+<div class="w-10 h-10 rounded-full bg-surface-container-high"></div>
+</div>
+</div>
+<div class="flex-grow flex items-center justify-center">
+<img alt="A minimalist architectural blueprint document on a clean desk" class="opacity-20 max-w-xs" data-alt="A clean minimalist architectural blueprint or legal document preview with subtle charcoal lines on a premium off-white paper texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEX0inoFP4Z9eugcpq-beAyRhN9alKFG-Dqv4M3l0VrSwB7B_ZNIClsxnUYcXyMA4XJ_0Qmqkljq1FLorjzwvf7G3q0eO5Sgnq-k13h4zodo2UloT4ST3hWYsWPphxloGWoT9Xrvov5oVtdwpwbRCXzf-pgao8ElC2ewyAVwWnY5tsPh3b2zBqGEfdhg-4lhg48xGErXSsEE9FSYUA60W0CRPPGV9_CnyUVrwkBA_uD4YkN9T4KsaLUeIkameLZ1zgDxWCrgq48Cc"/>
+</div>
+</div>
+<!-- Overlay / Bottom Sheet Backdrop -->
+<div class="absolute inset-0 bottom-sheet-backdrop z-40"></div>
+<!-- Bottom Sheet Color Picker -->
+<div class="absolute bottom-0 left-0 right-0 z-50 transform transition-transform duration-500 ease-out">
+<div class="max-w-xl mx-auto bg-surface-container-lowest rounded-t-[2.5rem] shadow-[0_-12px_48px_rgba(0,0,0,0.12)] p-8 md:pb-12">
+<!-- Handle bar for visual cue -->
+<div class="w-12 h-1.5 bg-surface-container-highest rounded-full mx-auto mb-8"></div>
+<header class="flex flex-col mb-8 text-center md:text-left">
+<h2 class="font-headline font-extrabold text-2xl tracking-tight text-on-surface">Pilih Warna</h2>
+<p class="font-body text-on-surface-variant text-sm mt-1">Warna baru berlaku untuk goresan berikutnya</p>
+</header>
+<!-- Color Grid (22 Baseline Colors from Kotlin) -->
+<div class="grid grid-cols-6 sm:grid-cols-8 gap-4 mb-10">
+<!-- 1. Hitam (Selected by default in original mockup) -->
+<button class="w-full aspect-square rounded-full bg-[#000000] border-4 border-surface-container-high ring-2 ring-primary transition-all scale-110 flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-sm" style="font-variation-settings: 'wght' 700;">check</span>
+</button>
+<!-- 2. Abu Muda -->
+<button class="w-full aspect-square rounded-full bg-[#BDBDBD] hover:scale-110 transition-transform"></button>
+<!-- 3. Merah -->
+<button class="w-full aspect-square rounded-full bg-[#F44336] hover:scale-110 transition-transform"></button>
+<!-- 4. Pink -->
+<button class="w-full aspect-square rounded-full bg-[#E91E63] hover:scale-110 transition-transform"></button>
+<!-- 5. Ungu Muda -->
+<button class="w-full aspect-square rounded-full bg-[#BA68C8] hover:scale-110 transition-transform"></button>
+<!-- 6. Ungu Tua -->
+<button class="w-full aspect-square rounded-full bg-[#7B1FA2] hover:scale-110 transition-transform"></button>
+<!-- 7. Indigo -->
+<button class="w-full aspect-square rounded-full bg-[#3F51B5] hover:scale-110 transition-transform"></button>
+<!-- 8. Biru Tua -->
+<button class="w-full aspect-square rounded-full bg-[#1976D2] hover:scale-110 transition-transform"></button>
+<!-- 9. Biru Muda -->
+<button class="w-full aspect-square rounded-full bg-[#03A9F4] hover:scale-110 transition-transform"></button>
+<!-- 10. Cyan -->
+<button class="w-full aspect-square rounded-full bg-[#00BCD4] hover:scale-110 transition-transform"></button>
+<!-- 11. Teal -->
+<button class="w-full aspect-square rounded-full bg-[#009688] hover:scale-110 transition-transform"></button>
+<!-- 12. Hijau Tua -->
+<button class="w-full aspect-square rounded-full bg-[#388E3C] hover:scale-110 transition-transform"></button>
+<!-- 13. Hijau Muda -->
+<button class="w-full aspect-square rounded-full bg-[#8BC34A] hover:scale-110 transition-transform"></button>
+<!-- 14. Hijau Lemon -->
+<button class="w-full aspect-square rounded-full bg-[#CDDC39] hover:scale-110 transition-transform"></button>
+<!-- 15. Kuning -->
+<button class="w-full aspect-square rounded-full bg-[#FFEB3B] hover:scale-110 transition-transform"></button>
+<!-- 16. Amber -->
+<button class="w-full aspect-square rounded-full bg-[#FFC107] hover:scale-110 transition-transform"></button>
+<!-- 17. Orange -->
+<button class="w-full aspect-square rounded-full bg-[#FF9800] hover:scale-110 transition-transform"></button>
+<!-- 18. Orange Tua -->
+<button class="w-full aspect-square rounded-full bg-[#F57C00] hover:scale-110 transition-transform"></button>
+<!-- 19. Coklat -->
+<button class="w-full aspect-square rounded-full bg-[#795548] hover:scale-110 transition-transform"></button>
+<!-- 20. Abu Gelap -->
+<button class="w-full aspect-square rounded-full bg-[#616161] hover:scale-110 transition-transform"></button>
+<!-- 21. Biru Abu Gelap -->
+<button class="w-full aspect-square rounded-full bg-[#455A64] hover:scale-110 transition-transform"></button>
+<!-- 22. Biru Abu Terang -->
+<button class="w-full aspect-square rounded-full bg-[#90A4AE] hover:scale-110 transition-transform"></button>
+</div>
+<!-- Action Footer -->
+<div class="flex justify-end items-center">
+<button class="bg-primary text-on-primary font-headline font-bold px-10 py-4 rounded-full shadow-lg shadow-primary/20 hover:bg-primary-container transition-all active:scale-95">
+                        Tutup
+                    </button>
+</div>
+</div>
+</div>
+</main>
+</body></html>

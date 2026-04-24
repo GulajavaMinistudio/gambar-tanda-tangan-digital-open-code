@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tentang Aplikasi - Tanda Tangan Digital</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006D44",
+                        "background-light": "#f5f8f7",
+                        "background-dark": "#0f231c",
+                        "surface": "#f8f9fa",
+                        "on-surface": "#191c1d",
+                        "on-surface-variant": "#3f4942",
+                        "primary-container": "#006d44",
+                        "on-primary-container": "#ffffff",
+                        "secondary": "#006D44",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"],
+                        "body": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(248, 249, 250, 0.85);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Mock Background: Main Menu Context -->
+<div class="fixed inset-0 overflow-hidden pointer-events-none opacity-40 blur-sm">
+<div class="p-8 max-w-md mx-auto space-y-8">
+<div class="h-12 w-48 bg-surface-container-highest rounded-full"></div>
+<div class="grid grid-cols-2 gap-4">
+<div class="aspect-square bg-surface-container-low rounded-2xl"></div>
+<div class="aspect-square bg-surface-container-low rounded-2xl"></div>
+<div class="aspect-square bg-surface-container-low rounded-2xl"></div>
+<div class="aspect-square bg-surface-container-low rounded-2xl"></div>
+</div>
+<div class="h-24 w-full bg-surface-container-low rounded-2xl"></div>
+</div>
+</div>
+<!-- Backdrop Overlay -->
+<div class="fixed inset-0 bg-on-surface/20 z-40"></div>
+<!-- Bottom Sheet Container -->
+<div class="fixed inset-x-0 bottom-0 z-50 flex flex-col items-center">
+<!-- Handle for tactile feel -->
+<div class="w-12 h-1.5 bg-on-surface/10 rounded-full mb-2"></div>
+<!-- Main Sheet Content -->
+<div class="glass-panel w-full max-w-2xl rounded-t-2xl shadow-2xl shadow-black/10 flex flex-col overflow-hidden">
+<!-- Header -->
+<header class="px-8 pt-8 pb-4 flex items-center justify-between">
+<h1 class="font-extrabold text-2xl tracking-tight text-primary font-display">Tentang Aplikasi</h1>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors font-display">
+<span class="material-symbols-outlined text-on-surface-variant">close</span>
+</button>
+</header>
+<!-- Body Content -->
+<main class="px-8 pb-12 space-y-6">
+<!-- Hero Info Section -->
+<section class="flex flex-col md:flex-row gap-6">
+<!-- App Identity Card -->
+<div class="flex-1 bg-surface-container-lowest p-6 rounded-2xl flex items-center gap-5 shadow-sm">
+<div class="w-16 h-16 bg-primary-container rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary-container text-4xl" style="font-variation-settings: 'FILL' 1;">edit_square</span>
+</div>
+<div>
+<h2 class="font-bold text-xl text-on-surface font-display">Tanda Tangan Digital</h2>
+<p class="font-label text-sm text-secondary font-semibold uppercase tracking-widest">v1.0 (Flutter Migration)</p>
+</div>
+</div>
+<!-- Developer Badge -->
+<div class="md:w-1/3 bg-surface-container-low p-6 rounded-2xl flex flex-col justify-center">
+<p class="text-xs text-on-surface-variant font-medium uppercase tracking-tighter mb-1">Developed By</p>
+<p class="font-bold text-on-surface font-display">Digital Atelier Team</p>
+</div>
+</section>
+<!-- Description Area -->
+<section class="bg-surface-container-low rounded-2xl overflow-hidden flex flex-col md:flex-row">
+<div class="flex-1 p-8">
+<h3 class="font-bold text-lg mb-3 font-display">Visi Kami</h3>
+<p class="text-on-surface-variant leading-relaxed text-balance">
+                            Aplikasi utilitas premium untuk membuat tanda tangan digital dengan cepat dan efisien. Fokus pada privasi dan kemudahan penggunaan offline.
+                        </p>
+</div>
+<div class="md:w-1/3 relative min-h-[140px]">
+<img alt="Hand holding a stylus signing on a sleek tablet screen" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6WNjpsPA3GSEFf5jqWw65dvpotdEd4LMCFuGuZDVKauAXXSCI9VAHpO8rwyOyzhdf_MBR4BD3S63W4ulzqlIgoMHZKTCrjfbsbaSlZWqn9c3ak9rICGjhKRrNapcscPcmrcZak7hwZU2m5Ar22IpOyBsTgo-7RfeyAWJ1tgtEW2frBZ6dW5UtfW_ZQbj_gzB4EiBGB-oj3_EBfs-Ldg6kI0ClROHi3iGI3V72sRne-vjf8S0OmyBtpw6hP5iRTZz7pxn9hxzV2_Y"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-low to-transparent"></div>
+</div>
+</section>
+<!-- Feature Pills -->
+<section class="flex flex-wrap gap-3">
+<div class="px-4 py-2 bg-primary/10 text-primary rounded-full text-xs font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-base">verified_user</span> 100% Privasi Terjaga
+                    </div>
+<div class="px-4 py-2 bg-primary/10 text-primary rounded-full text-xs font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-base">cloud_off</span> Siap Offline
+                    </div>
+<div class="px-4 py-2 bg-primary/10 text-primary rounded-full text-xs font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-base">bolt</span> Performa Tinggi
+                    </div>
+</section>
+<!-- Action Button -->
+<div class="pt-4">
+<button class="w-full bg-primary hover:opacity-90 text-white font-display font-bold py-5 rounded-lg shadow-lg shadow-primary/20 transition-all active:scale-95 flex items-center justify-center gap-2">
+                        Tutup
+                    </button>
+</div>
+</main>
+</div>
+</div>
+</body></html>

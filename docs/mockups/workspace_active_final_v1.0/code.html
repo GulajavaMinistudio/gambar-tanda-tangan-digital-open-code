@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Digital Atelier - Ruang Kerja Tanda Tangan</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-tint": "#006d44",
+              "on-tertiary-fixed": "#380c00",
+              "secondary-container": "#fe7e4f",
+              "primary-fixed-dim": "#80d8a6",
+              "on-surface": "#191c1d",
+              "on-primary-fixed-variant": "#005232",
+              "on-surface-variant": "#3f4942",
+              "error": "#ba1a1a",
+              "on-primary": "#ffffff",
+              "primary": "#005232",
+              "on-tertiary-container": "#ffcfbf",
+              "background": "#f8f9fa",
+              "on-error": "#ffffff",
+              "tertiary": "#832800",
+              "on-secondary": "#ffffff",
+              "secondary-fixed-dim": "#ffb59c",
+              "on-secondary-fixed-variant": "#822800",
+              "surface-dim": "#d9dadb",
+              "primary-container": "#006d44",
+              "on-primary-container": "#93ecb8",
+              "surface-container-low": "#f3f4f5",
+              "inverse-on-surface": "#f0f1f2",
+              "on-primary-fixed": "#002111",
+              "surface-container-lowest": "#ffffff",
+              "inverse-surface": "#2e3132",
+              "secondary": "#a43c12",
+              "on-secondary-fixed": "#380c00",
+              "secondary-fixed": "#ffdbcf",
+              "outline-variant": "#bec9bf",
+              "on-tertiary": "#ffffff",
+              "surface-container-high": "#e7e8e9",
+              "tertiary-container": "#a53d12",
+              "on-secondary-container": "#6b1f00",
+              "surface": "#f8f9fa",
+              "on-error-container": "#93000a",
+              "error-container": "#ffdad6",
+              "outline": "#6f7a71",
+              "inverse-primary": "#80d8a6",
+              "surface-variant": "#e1e3e4",
+              "surface-container": "#edeeef",
+              "surface-bright": "#f8f9fa",
+              "on-tertiary-fixed-variant": "#822800",
+              "surface-container-highest": "#e1e3e4",
+              "tertiary-fixed-dim": "#ffb59c",
+              "on-background": "#191c1d",
+              "primary-fixed": "#9cf5c1",
+              "tertiary-fixed": "#ffdbcf"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        .signature-stroke {
+            stroke-dasharray: 1000;
+            stroke-dashoffset: 0;
+        }
+        .editorial-shadow {
+            box-shadow: 0 8px 32px rgba(25, 28, 29, 0.04);
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-[#f8f9fa] sticky top-0 z-40">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="hover:bg-surface-container-low transition-colors p-2 rounded-full active:scale-95 duration-150 text-primary">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-headline font-bold text-lg tracking-tight text-primary">Tanda Tangan</h1>
+</div>
+</div>
+</header>
+<main class="flex-1 max-w-4xl mx-auto w-full px-6 pt-4 pb-16">
+<!-- Horizontal Action Row (Moved below app bar as per DEV-MED-03) -->
+<div class="flex items-center gap-2 overflow-x-auto pb-6 scrollbar-hide">
+<button class="flex-none flex items-center gap-2 px-5 py-2.5 bg-surface-container-lowest editorial-shadow rounded-full text-primary font-semibold text-sm hover:bg-surface-container-low transition-all active:scale-95 whitespace-nowrap">
+<span class="material-symbols-outlined text-[18px]">palette</span>
+                Ganti Warna
+            </button>
+<button class="flex-none flex items-center gap-2 px-5 py-2.5 bg-gradient-to-br from-primary to-primary-container text-on-primary rounded-full font-bold text-sm shadow-lg shadow-primary/10 hover:shadow-primary/20 transition-all active:scale-95 whitespace-nowrap">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+                Simpan
+            </button>
+<button class="flex-none flex items-center gap-2 px-5 py-2.5 bg-surface-container-lowest editorial-shadow rounded-full text-on-surface-variant font-semibold text-sm hover:bg-surface-container-low transition-all active:scale-95 whitespace-nowrap">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+                Hapus
+            </button>
+</div>
+<!-- Header Editorial Section -->
+<div class="mb-10">
+<span class="text-secondary font-headline font-bold tracking-widest text-xs uppercase mb-2 block">Ruang Kerja</span>
+<h2 class="font-headline font-extrabold text-4xl md:text-5xl tracking-tight text-primary leading-none">Abadikan Keaslian Anda.</h2>
+<p class="text-on-surface-variant mt-4 max-w-md text-lg leading-relaxed">Atelier digital menyediakan lingkungan yang terfokus untuk konfirmasi legal Anda.</p>
+</div>
+<!-- Canvas Card (Active State) -->
+<div class="relative group">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary/5 to-secondary/5 rounded-[2rem] blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
+<div class="relative bg-surface-container-lowest rounded-[1.5rem] min-h-[400px] flex items-center justify-center overflow-hidden editorial-shadow border border-outline-variant/10">
+<!-- Signature Visualization -->
+<svg class="w-full max-w-lg h-auto drop-shadow-sm opacity-90" viewbox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+<path class="signature-stroke" d="M50,120 Q80,40 120,100 T220,90 T320,110 M150,140 Q180,160 210,130" fill="none" stroke="#191c1d" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"></path>
+<path d="M100,80 L110,75 M250,70 L260,65" fill="none" stroke="#191c1d" stroke-linecap="round" stroke-width="1.5"></path>
+</svg>
+<!-- Floating Toolbar removed as per DEV-CRIT-05 -->
+</div>
+</div>
+<!-- Inline Status Region -->
+<div class="mt-8 flex items-center gap-3 px-2">
+<div class="flex h-2 w-2 relative">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span>
+</div>
+<p class="text-sm font-medium text-on-surface-variant tracking-wide">Canvas aktif — <span class="text-primary font-bold">Siap menangkap.</span></p>
+</div>
+</main>
+<!-- Bottom Navigation removed as per DEV-CRIT-01 -->
+<!-- Desktop Minimal Footer -->
+<footer class="hidden md:flex fixed bottom-8 left-1/2 -translate-x-1/2 items-center gap-8 px-8 py-3 bg-surface-container-lowest/40 backdrop-blur-md rounded-full border border-outline-variant/10 text-[10px] tracking-[0.2em] uppercase font-bold text-on-surface-variant/60">
+<span>Teknik Presisi</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span>Lingkungan Aman</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span>Digital Atelier © 2024</span>
+</footer>
+</body></html>
